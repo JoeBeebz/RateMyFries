@@ -58,7 +58,7 @@ Without a key, ordinary browsing, accounts, admin workflows, manual business/add
 
 ## Sprint 5 restaurant map
 
-Search includes an on-demand Google map and an accessible restaurant selector with matching fry details. Configure `GOOGLE_MAPS_BROWSER_KEY` separately from the private server Places key. This browser key is intentionally public: restrict it to Maps JavaScript API and the exact HTTP referrer origins used for review. Enable Maps JavaScript API in the existing Google project. Never reuse or expose the server key. Map scripts are requested only after Load interactive map; provider failures retain catalogue browsing. Missing coordinates are omitted from markers, and live Google location data is not written to SQLite. Existing exact-name search behavior and private POST location inputs are preserved.
+Search includes an automatically loaded Google map and an accessible restaurant selector with matching fry details. Configure `GOOGLE_MAPS_BROWSER_KEY` separately from the private server Places key. This browser key is intentionally public: restrict it to Maps JavaScript API and the exact HTTP referrer origins used for review. Enable Maps JavaScript API in the existing Google project. Never reuse or expose the server key. The map loads automatically. Selecting a marker or restaurant hides other markers; clicking the map background, closing the popup or clearing selection restores them. Provider failures retain catalogue browsing and offer a retry. Missing coordinates are omitted from markers, and live Google location data is not written to SQLite. Existing exact-name search behavior and private POST location inputs are preserved.
 
 ## Validation
 
